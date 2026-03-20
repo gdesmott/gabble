@@ -41,7 +41,7 @@ mod tests {
     pub fn default() {
         use crate::Gab;
         use rand::rng;
-        use rand::Rng;
+        use rand::RngExt;
         let mut rng = rng();
         let gib: Gab = rng.random();
         assert!(!gib.is_empty());

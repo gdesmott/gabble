@@ -46,7 +46,7 @@ mod tests {
     pub fn gablength() {
         use crate::GabLength;
         use rand::rng;
-        use rand::Rng;
+        use rand::RngExt;
         let mut rng = rng();
         let gib: GabLength<4> = rng.random();
         assert!(!gib.is_empty());

@@ -6,7 +6,7 @@ Gabble provides type [`Gab`] and [`GabLength`] that represents a random pseudo-w
 These types implement [`Distribution`](rand::distributions) trait which means they can be generated in an idomatic way by using method from [`rand::Rng`] such as [`gen()`](rand::Rng::gen()).
 ### Example
 ``` rust
-use rand::{rng, Rng};
+use rand::{rng, RngExt};
 let mut rng = rng();
 
 // `Gab` gives gibberish of some moderate length
@@ -49,5 +49,6 @@ mod syllables;
 
 pub use crate::default::Gab;
 pub use crate::gabble::Gabble;
-pub use crate::length::GabLength;pub use crate::syllables::Syllable;
+pub use crate::length::GabLength;
+pub use crate::syllables::Syllable;
 use crate::syllables::{FINALS, INITIALS, VOWELS};

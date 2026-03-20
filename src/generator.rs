@@ -1,6 +1,7 @@
 use crate::Syllable;
 use crate::{FINALS, INITIALS, VOWELS};
 use rand::seq::IndexedRandom;
+use rand::RngExt;
 
 pub fn generate<R: rand::Rng + ?Sized>(
     rng: &mut R,
